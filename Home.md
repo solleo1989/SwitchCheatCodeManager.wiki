@@ -34,6 +34,9 @@ It has a very common Windows GUI and easy to use.
 - Support direct overwrite once you have the _output path_ set
   - It will automatically detect the output **Atmosphere** directory
   - Or you can manually set `[output_folder]` in the "`config\settings.ini`"
+- Add [:ENABLE] and disable checkbox for each individual cheat code to follow the [v1.0.8](https://github.com/proferabg/EdiZon-Overlay/releases/tag/v1.0.8) Edizon Overlay change.
+- Add [SubSection] pivoting function and direct update function.
+- Display small preview game icon in the game selection dropdown.
 
 ## Usage
 
@@ -81,6 +84,8 @@ It has a very common Windows GUI and easy to use.
       tool_ to position corresponding _`cheat title`_ across the cheat file.
 
     - If a cheat has **`[SubSection]`** defined, it will be recognized in "**Cheat Sections**" as well. All **`SubSection`s** will be shown in small sections, and _auto-scroll positioning_ function is also supported.
+
+    - With proferabg's [v1.0.8](https://github.com/proferabg/EdiZon-Overlay/releases/tag/v1.0.8) update, add enable/disable function for pre-selected cheats. It will add :ENABLED for the cheats you wanna turn on as game load.
 
 6. If **Output path** (from SDcard/FTP/Drive) has been set, you can directly overwrite single cheat or a folder of cheats.
     > It will automatically detect each drive and find the **Atmosphere** contents folder.
